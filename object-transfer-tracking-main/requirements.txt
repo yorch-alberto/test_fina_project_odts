@@ -1,0 +1,8 @@
+ultralytics
+opencv-python
+numpy
+pandas
+streamlit
+plotly
+networkx
+imageio-ffmpeg

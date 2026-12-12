@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# YOLO model weights
+*.pt
+*.onnx
+*.pth
+
+# Video files
+*.mp4
+*.MP4
+*.avi
+*.mov
+*.mkv
+
+# Generated analysis results
+output/
+output_baseline*/
+runs/
+
+# Uploaded videos
+data/uploads/
+
+# SQLite database
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets
+.streamlit/secrets.toml
